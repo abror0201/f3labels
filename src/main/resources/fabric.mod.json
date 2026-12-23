@@ -1,0 +1,2 @@
+{"schemaVersion":1,"id":"f3labels","version":"1.0.0","name":"F3 Labels","environment":"client",
+ "mixins":["f3labels.mixins.json"],"depends":{"minecraft":"1.21.11","fabricloader":">=0.18.0"}}
